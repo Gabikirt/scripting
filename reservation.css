@@ -1,0 +1,162 @@
+
+
+h2 {
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+th {
+  background: #2c3e50;
+  color: white;
+}
+
+.free {
+  background: #d4edda;
+  color: #155724;
+  font-weight: bold;
+}
+
+.busy {
+  background: #f8d7da;
+  color: #721c24;
+  font-weight: bold;
+}
+
+.reservation-section {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.reservation-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+
+input, select, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #1f3c88;
+  outline: none;
+  box-shadow: 0 0 5px rgba(31,60,136,0.2);
+}
+
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+
+.weather-widget {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.status-msg {
+  max-width: 800px;
+  margin: 0 auto 10px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  min-height: 18px;
+}
+
+.status-success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.status-info {
+  background: #eef3fb;
+  color: #1f3c88;
+}
+
+.my-reservations-section {
+  max-width: 800px;
+  margin: 30px auto 50px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.my-reservations-section h3 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+#reservations-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#reservations-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.cancel-btn {
+  background: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
